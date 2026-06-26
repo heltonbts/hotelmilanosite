@@ -65,8 +65,9 @@ h3{font-size:1.3rem}
   position:fixed;inset:0 0 auto 0;z-index:100;
   transition:background .3s,box-shadow .3s,padding .3s;
   padding:.5rem 0;
+  background:var(--sand);box-shadow:0 2px 12px rgba(0,0,0,.06);
 }
-.site-header.scrolled{background:var(--sand);box-shadow:0 4px 20px rgba(0,0,0,.08)}
+.site-header.scrolled{box-shadow:0 4px 20px rgba(0,0,0,.08)}
 .header-inner{display:flex;align-items:center;gap:1.5rem}
 .logo img{width:auto;height:64px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.25))}
 .main-nav{margin-left:auto}
