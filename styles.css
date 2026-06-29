@@ -221,8 +221,10 @@ h3{font-size:1.3rem}
 @media(max-width:560px){
   .amenities-list,.reviews,.gallery,.rooms-grid,.footer-grid{grid-template-columns:1fr}
   .hero-actions{flex-direction:column;align-items:flex-start;margin:1.1rem 0 1rem}
-  .hero{align-items:flex-end}
-  .hero::after{background:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.05) 30%,rgba(0,0,0,.65) 50%,#000 62%,#000 100%)}
+  .hero{align-items:flex-end;background:#0f2827}
+  .hero-bg{transform:none}
+  .hero-bg img{object-fit:contain;object-position:center top}
+  .hero::after{background:linear-gradient(180deg,transparent 0%,transparent 45%,rgba(15,40,39,.55) 70%,rgba(15,40,39,.95) 100%)}
   .hero-content{padding:5rem 0 1.2rem}
   .hero h1{font-size:1.55rem;line-height:1.2}
   .hero-sub{font-size:1rem;margin-top:.5rem}
